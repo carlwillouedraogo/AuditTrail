@@ -1,0 +1,32 @@
+###
+@site=http://localhost:8082
+
+GET {{site}}/audits
+Accept: application/json
+
+###
+
+
+POST {{site}}/audit
+Content-Type: application/json
+
+{
+  "message": "nouvelle personne ajoutée",
+  "actionType" : "ADD",
+  "applicationSource" : "personApp",
+  "creationDate" : "2024-05-28"
+}
+###
+POST {{site}}/v1/audit
+Content-Type: application/json
+
+{
+  "message": "nouvelle personne ajoutée",
+  "actionType" : "ADD",
+  "applicationSource" : "personApp",
+  "creationDate" : "2024-05-28"
+}
+
+###
+
+
